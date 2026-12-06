@@ -60,7 +60,7 @@ mi_crud/
 1. Clonar el repositorio:
 
    ```bash
-   git clone https://github.com/josemiguelpinoj-source/DesafioMi_Crud.git
+   git clone https://github.com/josemiguelpinoj-source/Desafio-Mi_Crud.git
    ```
 
 2. Crear y activar el entorno virtual:
