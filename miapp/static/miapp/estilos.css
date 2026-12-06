@@ -1,0 +1,120 @@
+/* estilos.css: lo generó una IA a partir de base.html y lista.html (ver el apunte del desafío) */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f7;
+    color: #222222;
+}
+
+/* Encabezado y menú (base.html) */
+header {
+    background-color: #1f2937;
+    color: white;
+    padding: 12px 32px;
+}
+
+header p {
+    margin: 0 0 8px 0;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+nav a {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    background-color: #374151;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #4b5563;
+}
+
+nav a.boton-admin {
+    background-color: #dc2626;
+    font-weight: bold;
+}
+
+nav a.boton-admin:hover {
+    background-color: #b91c1c;
+}
+
+/* Contenido de cada página */
+main {
+    max-width: 860px;
+    margin: 24px auto;
+    padding: 24px 32px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin-top: 0;
+    color: #111827;
+}
+
+h2 {
+    margin-top: 32px;
+    color: #111827;
+}
+
+/* Tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #1f2937;
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #e5e7eb;
+    padding: 10px;
+}
+
+tr:nth-child(even) td {
+    background-color: #f9fafb;
+}
+
+td a {
+    margin-right: 8px;
+    color: #2563eb;
+}
+
+/* Formularios */
+input {
+    padding: 8px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    width: 260px;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Pie de página (base.html) */
+footer {
+    text-align: center;
+    font-size: 13px;
+    color: #6b7280;
+    padding: 16px;
+}

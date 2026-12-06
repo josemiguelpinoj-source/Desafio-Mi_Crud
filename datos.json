@@ -1,0 +1,18 @@
+[
+{
+  "model": "miapp.dato",
+  "pk": 1,
+  "fields": {
+    "nombre": "Dato 1",
+    "valor": 10
+  }
+},
+{
+  "model": "miapp.dato",
+  "pk": 2,
+  "fields": {
+    "nombre": "Dato 2 ",
+    "valor": 25
+  }
+}
+]
